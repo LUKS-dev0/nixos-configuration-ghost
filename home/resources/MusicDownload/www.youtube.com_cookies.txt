@@ -1,0 +1,2 @@
+# Cookies placeholder — this sanitized copy ships no YouTube cookies.
+# Export your own cookies.txt into ~/.cache/www.youtube.com_cookies.txt.

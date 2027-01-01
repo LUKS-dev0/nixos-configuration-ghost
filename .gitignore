@@ -1,0 +1,9 @@
+result
+home/result
+
+# Credential/cert files excluded from this sanitized repo copy.
+# (Delete them locally if they were copied in; never commit real ones.)
+system/resources/pki/mkcert-rootCA.pem
+system/resources/protonmail/cert.pem
+system/resources/searxng/noctua.key
+system/resources/searxng/noctua.crt

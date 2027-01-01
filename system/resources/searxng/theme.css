@@ -1,0 +1,181 @@
+/* umbra theme for SearXNG — mirrors the desktop desktop ramp
+   (~Documents/cheatsheets/colors.md, umbra.vim, userContent.css, rofi, waybar).
+   Semantic rule: brightness = importance, nothing hue-based.
+   canvas #121212 · float #1a1a1a · panel #1e1e1e · line #161616 · rule #323232
+   text #dddddd · strings #efefef · loud #ffffff · dim #8a8a8a · faint #545454
+   selection = stark white bg + #121212 text (rofi/vim/browser convention).
+   Appended to the compiled simple-theme CSS; :root prefix matches the stock
+   selectors' specificity (0,2,0) so this block wins. */
+
+:root.theme-black,
+:root.theme-dark {
+  /* base */
+  --color-base-font: #c6c6c6;
+  --color-base-font-rgb: 198, 198, 198;
+  --color-base-background: #121212;
+  --color-base-background-mobile: #121212;
+  --color-url-font: #efefef;
+  --color-url-visited-font: #8a8a8a;
+
+  /* header / footer */
+  --color-header-background: #121212;
+  --color-header-border: #323232;
+  --color-footer-background: #121212;
+  --color-footer-border: #323232;
+
+  /* search box (panel like rofi container) */
+  --color-search-border: #323232;
+  --color-search-shadow: 0 2px 8px #01010180;
+  --color-search-background: #1e1e1e;
+  --color-search-font: #efefef;
+  --color-search-background-hover: #ffffff; /* inverts text to panel color */
+
+  /* categories: focused = white (waybar focused workspace) */
+  --color-categories-item-selected-font: #ffffff;
+  --color-categories-item-border-selected: #ffffff;
+
+  /* autocomplete dropdown */
+  --color-autocomplete-font: #dddddd;
+  --color-autocomplete-border: #323232;
+  --color-autocomplete-background: #1e1e1e;
+  --color-autocomplete-background-hover: #222222;
+
+  /* buttons: stark white highlight, dark text */
+  --color-btn-background: #ffffff;
+  --color-btn-font: #121212;
+  --color-show-btn-background: #323232;
+  --color-show-btn-font: #dddddd;
+
+  /* answers */
+  --color-answer-font: #dddddd;
+  --color-answer-background: #1a1a1a;
+
+  /* results (cursorline surface) */
+  --color-result-background: #161616;
+  --color-result-border: #323232;
+  --color-result-url-font: #dddddd;
+  --color-result-link-font: #dddddd;
+  --color-result-link-font-highlight: #ffffff; /* vim IncSearch: loud */
+  --color-result-link-visited-font: #8a8a8a;
+  --color-result-vim-selected: #1e1e1ecc; /* cursorline wash */
+  --color-result-vim-arrow: #ffffff; /* hypr active border */
+  --color-result-description-highlight-font: #ffffff;
+  --color-result-publishdate-font: #8a8a8a; /* dim metadata */
+  --color-result-engines-font: #787878; /* faintest text */
+  --color-result-search-url-border: #323232;
+  --color-result-search-url-font: #dddddd;
+  --color-result-keyvalue-col-table: #1e1e1e;
+  --color-result-keyvalue-odd: #161616;
+  --color-result-keyvalue-even: #1a1a1a;
+  --color-result-detail-font: #dddddd;
+  --color-result-detail-label-font: #8a8a8a;
+  --color-result-detail-background: #1a1a1a;
+  --color-result-detail-hr: #323232;
+  --color-result-detail-link: #efefef;
+  --color-result-detail-loader-border: #ffffff33;
+  --color-result-detail-loader-borderleft: #0000;
+  --color-result-image-span-font: #dddddd;
+  --color-result-image-span-font-selected: #121212;
+  --color-result-image-background: #222222;
+
+  /* sidebar */
+  --color-sidebar-font: #dddddd;
+  --color-sidebar-background: #121212;
+  --color-sidebar-border: #323232;
+
+  /* back to top */
+  --color-backtotop-font: #dddddd;
+  --color-backtotop-border: #323232;
+  --color-backtotop-background: #1e1e1e;
+
+  /* status colors: severity by brightness (umbra diagnostics) */
+  --color-error: #ffffff;
+  --color-error-background: #222222;
+  --color-warning: #9e9e9e;
+  --color-warning-background: #1e1e1e;
+  --color-success: #c6c6c6;
+  --color-success-background: #1e1e1e;
+
+  /* settings page */
+  --color-settings-tr-hover: #222222;
+  --color-settings-engine-description-font: #8a8a8a;
+  --color-settings-table-group-background: #1a1a1a;
+
+  /* toolkit */
+  --color-toolkit-badge-font: #dddddd;
+  --color-toolkit-badge-background: #454545;
+  --color-toolkit-kbd-font: #121212;
+  --color-toolkit-kbd-background: #dddddd;
+  --color-toolkit-dialog-border: #323232;
+  --color-toolkit-dialog-background: #1e1e1e;
+  --color-toolkit-tabs-label-border: #222222;
+  --color-toolkit-tabs-section-border: #323232;
+  --color-toolkit-select-background: #1e1e1e;
+  --color-toolkit-select-border: #323232;
+  --color-toolkit-select-background-hover: #222222;
+  --color-toolkit-input-text-font: #dddddd;
+  --color-toolkit-checkbox-onoff-off-background: #222222;
+  --color-toolkit-checkbox-onoff-on-background: #222222;
+  --color-toolkit-checkbox-onoff-on-mark-background: #ffffff;
+  --color-toolkit-checkbox-onoff-on-mark-color: #121212;
+  --color-toolkit-checkbox-onoff-off-mark-background: #545454;
+  --color-toolkit-checkbox-onoff-off-mark-color: #121212;
+  --color-toolkit-checkbox-label-background: #1e1e1e;
+  --color-toolkit-checkbox-label-border: #323232;
+  --color-toolkit-checkbox-input-border: #ffffff;
+  --color-toolkit-engine-tooltip-border: #323232;
+  --color-toolkit-engine-tooltip-background: #1e1e1e;
+  --color-toolkit-loader-border: #ffffff33;
+  --color-toolkit-loader-borderleft: #0000;
+  --color-doc-code: #dddddd;
+  --color-doc-code-background: #1a1a1a;
+  --color-favicon-background-color: #323232;
+  --color-favicon-border-color: #454545;
+}
+
+/* Desktop conventions beyond the variable set (mirrors userChrome/userContent):
+   "Kode Mono" everywhere, sharp corners. */
+html,
+body,
+select,
+textarea {
+  font-family: sans-serif !important;
+}
+
+input,
+button {
+  font-family: monospace !important;
+}
+
+button {
+  font-weight: bold;
+}
+
+put {
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+}
+button {
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+}
+
+* {
+  border-radius: 0 !important;
+}
+
+/* Index page: just the "Noctua" wordmark, no logo image */
+.index .title {
+  background: none;
+  min-height: 0;
+  margin: 6rem auto 0;
+}
+
+.index .title h1 {
+  visibility: visible;
+  color: #efefef;
+  font-family: monospace;
+  font-size: 5rem;
+  font-weight: 700;
+  text-align: center;
+}

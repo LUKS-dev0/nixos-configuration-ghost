@@ -1,0 +1,83 @@
+#root.root {
+  --general-border-radius: 0;
+}
+#root.root {
+  --status-active: #efefef;
+}
+#root.root {
+  --status-notice: #ff0000;
+}
+#root.root {
+  --notification-fg: rgb(255, 255, 255);
+}
+#root.root {
+  --accent: #ffffff62;
+}
+#root.root {
+  --toolbar-el-overlay-selected-border: #ffffff;
+}
+#root.root {
+  --toolbar-el-overlay-active-border: rgba(255, 255, 255, 1);
+}
+#root.root {
+  --tabs-normal-bg: ;
+}
+#root.root {
+  --frame-el-overlay-hover-bg: #ffffff05;
+}
+#root.root {
+  --frame-el-overlay-selected-border: #ffffff;
+}
+#root.root {
+  --toolbar-bg: #121212;
+}
+#root.root {
+  --toolbar-fg: #efefef;
+}
+#root.root {
+  --frame-el-overlay-selected-bg: #ffffff;
+}
+#root.root {
+  --tabs-progress-bg: #545454;
+}
+#root.root {
+  --tabs-activated-fg: #ffffff;
+}
+#root.root {
+  --tabs-normal-fg: #efefef;
+}
+#root.root {
+  --tabs-activated-bg: #262626;
+}
+#root.root {
+  --tabs-border-radius: 3px;
+}
+
+#root.root {
+  --general-margin: 5px;
+}
+#root.root {
+  --nav-btn-fg: #efefef;
+}
+#root.root {
+  --frame-fg: #efefef;
+}
+#root.root {
+  --frame-bg: #202020;
+}
+.Tab[data-selected="true"] .body {
+  background-color: #efefef;
+  border: 2px solid #121212a0;
+}
+.Tab[data-selected="true"] .body * {
+  color: #121212;
+}
+.Tab[data-active="true"] * {
+  font-weight: 700;
+}
+.Tab[data-active="true"]:hover * {
+  font-weight: 700;
+}
+:root * {
+  font-family: monospace !important;
+}

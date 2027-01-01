@@ -1,0 +1,125 @@
+* {
+  font-family: "LibrewolfLogo", "JetBrainsMono Nerd Font";
+  font-size: 12;
+}
+
+window#waybar {
+  border-radius: 0px;
+  background-color: rgba(20, 20, 20, 0.9);
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  color: rgba(220, 220, 220, 1);
+}
+
+window#waybar.hidden {
+  opacity: 0.2;
+}
+
+/*
+window#waybar.empty {
+    background-color: transparent;
+}
+window#waybar.solo {
+    background-color: #FFFFFF;
+}
+*/
+
+#image {
+  margin-left: 16px;
+}
+
+window#waybar.termite {
+  background-color: #3f3f3f;
+}
+
+window#waybar.chromium {
+  background-color: #000000;
+  border: none;
+}
+
+#pulseaudio:hover {
+  background-color: #a37800;
+}
+
+#workspaces {
+  margin: 12px 12px;
+  padding: 2px 3px;
+  border-radius: 0px;
+  background-color: rgba(45, 45, 45, 0.4);
+}
+
+#workspaces button {
+  font-size: 12px;
+  padding: 0px 5px;
+  margin: 0 4px;
+
+  background-color: transparent;
+  color: rgba(160, 160, 160, 1);
+
+  transition: ease-in-out 0.2s;
+}
+
+#workspaces button:hover {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+#workspaces button.focused,
+#workspaces button.active {
+  font-weight: 800;
+  color: rgba(255, 255, 255, 1);
+  text-shadow: 0px 0px 2px rgba(255, 255, 255, 0.2);
+
+  transition: ease-in-out 0.2s;
+}
+
+#workspaces button.urgent {
+  color: #dfc173;
+}
+
+#clock,
+#battery,
+#cpu,
+#memory,
+#disk,
+#temperature,
+#backlight,
+#network,
+#pulseaudio,
+#wireplumber,
+#custom-media,
+#tray,
+#mode,
+#idle_inhibitor,
+#scratchpad,
+#power-profiles-daemon,
+#language,
+#custom-mpris {
+  margin: 8px 12px;
+  padding: 0 5px;
+  color: rgba(190, 190, 190, 1);
+}
+
+#clock {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 1);
+  text-shadow: 0 0 2px rgba(255, 255, 255, 0.2);
+}
+
+#custom-mpris {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 1);
+  text-shadow: 0 0 2px rgba(255, 255, 255, 0.2);
+
+  transition: ease-in-out 0.2s;
+}
+
+window#waybar.HMDI-A-1 {
+  font-size: 10px;
+}
+
+window#waybar.HDMI-A-1 #custom-mpris {
+  font-size: 10px;
+}
+
+window#waybar.HDMI-A-1 #clock {
+  font-size: 14px;
+}

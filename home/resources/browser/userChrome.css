@@ -1,0 +1,27 @@
+#TabsToolbar,
+#vertical-tabs,
+tooltip,
+#sidebar-container,
+#sidebar-panel-header {
+  display: none !important;
+}
+#sidebar-box {
+  padding-inline-start: 0px !important;
+}
+
+* {
+  border-radius: 0px !important;
+}
+
+:root {
+  #urlbar-revert-button {
+    fill: #8e8e8e !important;
+  }
+
+  .urlbar {
+    --chrome-box-shadow: #efefef20 !important;
+    * {
+      font-family: "Kode Mono";
+    }
+  }
+}
